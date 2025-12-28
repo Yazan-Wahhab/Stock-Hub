@@ -1,0 +1,257 @@
+.mainPortfolio {
+    background-color: #f8fafc;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.headNav {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    background: linear-gradient(to right, #009688, #009966);
+    /* align-items: center; */
+    height: 60px;
+    position: sticky;
+    top: 0;
+}
+.nameNav {
+    color: white;
+}
+.headNav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    color: #dff2ed;
+    align-items: center;
+}
+.logoutBtn button {
+    background-color: white;
+    color: #1aa195;
+    height: 40px;
+    width: 80px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 14px;
+}
+.portfolioNav {
+    display: flex;
+    justify-content: space-between;
+    height: 60px;
+    padding-top: 20px;
+    padding-right: 10px;
+    padding-left: 30px;
+}
+.leftNavPortfolio {
+    margin-bottom: 4px;
+}
+.leftNavPortfolio div {
+    color: grey;
+}
+.headNav {
+    display: flex;
+    justify-content: space-around;
+    background-color: red;
+    /* align-items: center; */
+    height: 60px;
+    position: sticky;
+    top: 0;
+}
+.headNav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+.logoutBtn button {
+    height: 40px;
+    width: 70px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+}
+.portfolioData {
+    box-sizing: border-box;
+    padding: 20px;
+    width: 80%;
+    /* margin: auto; */
+    display: flex;
+    justify-content: space-between;
+    /* background-color: blue; */
+}
+.portfolioWelcome {
+    width: 80%;
+    /* background-color: black; */
+    /* display: flex;
+    flex-direction: column;
+    gap: 200px; */
+}
+.leftNavPortfolio{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.portfolioData div {
+    display: flex;
+    flex-direction: column;
+    background-color: green;
+    gap: 10px;
+    border-radius: 9px;
+    /* height: 160px; */
+    width: 28%;
+    height: 140px;
+    padding: 20px 30px 140px 30px;
+    /* padding-bottom: 30px; */
+    box-sizing: border-box;
+}
+.portfolioData div > :first-child {
+    /* background-color: red; */
+        flex-shrink: 0;
+
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.portfolioData div p {
+    color: #d0fae5;
+}
+/* .portfolioData div p >:first-child{
+    background-color: red;
+} */
+.portfolioData div h1 {
+    color: white;
+    font-weight: 500;
+}
+.bodyPortfolio {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+/* .portfolioTable {
+    width: 80%;
+    background-color: burlywood;
+}
+.portfolioTable table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.portfolioTable table tbody tr {
+    border-bottom: 1px solid #edf2f7;
+}
+
+.portfolioTable table thead tr th {
+    text-align: center;
+    border-bottom: 1px solid #edf2f7;
+}
+
+.portfolioTable table thead tr th:first-child {
+    text-align: left;
+}
+.portfolioTable table tbody tr th {
+    text-align: left;
+}
+.portfolioTable table tbody tr td {
+    text-align: center;
+}
+.sellBtn {
+    width: 40px;
+    height: 30px;
+    border-radius: 8px;
+    border: 2px solid transparent;
+} */
+.portfolioTable {
+    width: 78%;
+    box-sizing: border-box;
+    background-color: #f8fafc;
+    border-radius: 12px;
+    /* padding: 16px; */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    overflow-x: auto;
+}
+
+.portfolioTable table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: "Inter", sans-serif;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.portfolioTable thead {
+    background-color: #f1f5f9;
+}
+
+.portfolioTable th,
+.portfolioTable td {
+    padding: 14px 16px;
+    text-align: center;
+    font-size: 14px;
+    /* color: #1e293b; */
+}
+
+.portfolioTable th {
+    font-weight: 600;
+    font-size: 13px;
+    text-transform: uppercase;
+    color: #475569;
+}
+.portfolioTable thead th{
+    color: #364153;
+    font-weight: bold;
+    font-size: 14px;
+}
+.portfolioTable thead tr>:first-child{
+    text-align: left;
+}
+.quantityValue{
+    color: #39aa3e;
+}
+.portfolioTable thead tr{
+    background: linear-gradient(to right, #2f8f9d, #3a7f7b);
+}
+.portfolioTable thead tr th{
+    color: white;
+}
+.portfolioTable tbody tr {
+    border-bottom: 1px solid #e2e8f0;
+    transition: background-color 0.2s ease;
+}
+.portfolioTable tbody th{
+    color: #399689;
+        text-align: left;
+
+
+}
+.portfolioTable tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.portfolioTable tbody tr:last-child {
+    border-bottom: none;
+}
+
+.sellBtn {
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: none;
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.sellBtn:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+.sellBtn:active {
+    transform: scale(0.97);
+}

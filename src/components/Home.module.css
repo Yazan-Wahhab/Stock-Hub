@@ -1,0 +1,243 @@
+.fatherHome {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+.headNav {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    background: linear-gradient(to right, #009688, #009966);
+    /* align-items: center; */
+    height: 60px;
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+}
+.nameNav {
+    color: white;
+}
+.headNav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    color: #dff2ed;
+    align-items: center;
+}
+.logoutBtn button {
+    background-color: white;
+    color: #1aa195;
+    height: 40px;
+    width: 80px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 14px;
+}
+.home {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.welcomeHome {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    background-color: white;
+    margin: auto;
+    height: 164px;
+    align-items: center;
+    padding: 0px 40px;
+    font-size: 28px;
+    font-weight: 400;
+    border-radius: 12px;
+    border-top: 8px solid #00bba7;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+.aboutHome {
+    display: flex;
+    flex-direction: column;
+    width: calc(80% + 80px);
+    height: 164px;
+    background-color: white;
+    margin: auto;
+    border-radius: 12px;
+    align-items: center;
+    gap: 30px;
+    padding-top: 10px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+.firstAbout {
+    background-color: white;
+    width: 95%;
+    font-size: 28px;
+    font-weight: 400;
+}
+.secondAbout {
+    background-color: white;
+    width: 95%;
+    line-height: 25px;
+    color: grey;
+}
+.quickLinksCaption {
+    font-size: 30px;
+    margin-left: 110px;
+}
+.quickLinks {
+    /* background-color: aqua; */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 20px;
+    /* padding: 20px; */
+    margin: auto;
+    width: 95%;
+    padding-left: 115px;
+}
+.stocksLink,
+.companiesLink,
+.portfoioLink,
+.priceLink,
+.commentLink,
+.cartLink {
+    background-color: white;
+    height: 110px;
+    width: 280px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 12px;
+    transition-duration: 0.4s;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+.stocksLink > :last-child,
+.companiesLink > :last-child,
+.portfoioLink > :last-child,
+.priceLink > :last-child,
+.commentLink > :last-child,
+.cartLink > :last-child {
+    color: grey;
+}
+.quickLinks > div:hover {
+    transform: scale(1.01);
+    z-index: 0;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+.iconLink {
+    transition-duration: 0.4s;
+    /* z-index: 0; */
+}
+.quickLinks > div:hover .iconLink {
+    transform: scale(1.09);
+    z-index: 0;
+}
+.stocksLink > :first-child,
+.companiesLink > :first-child,
+.portfoioLink > :first-child,
+.priceLink > :first-child,
+.commentLink > :first-child,
+.cartLink > :first-child {
+    background-color: chocolate;
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.aboveCharts {
+    display: flex;
+    justify-content: space-around;
+    /* background-color: blue; */
+}
+.firstAboveCharts {
+    background: linear-gradient(to right, #00b8a4, #00b8a4);
+}
+.secondAboveCharts {
+    background: linear-gradient(to right, #00b87a, #00a56e);
+}
+.thirdAboveCharts {
+    background: linear-gradient(to right, #00b4d7, #00a1c6);
+}
+.aboveCharts div {
+    height: 60px;
+    width: 280px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 12px;
+}
+.aboveCharts div h1,
+.aboveCharts div p {
+    color: white;
+}
+.aboveCharts > :first-child {
+    margin-left: 30px;
+}
+footer {
+    display: flex;
+    /* background-color: fuchsia; */
+    justify-content: space-around;
+    gap: 40px;
+    width: 85%;
+}
+.chartOne {
+    width: 50%;
+    background-color: white;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+
+    border-radius: 14px;
+    padding: 20px;
+}
+.tabelHome {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+    width: 50%;
+}
+
+.tabelHome h3 {
+    /* color: #009688; */
+    margin-bottom: 15px;
+    font-weight: 600;
+    font-size: 18px;
+}
+.tabelHome table {
+    height: 90%;
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+}
+
+.tabelHome thead th {
+    background: #009688;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-weight: 600;
+}
+.tabelHome tbody tr {
+    transition: 0.2s ease;
+}
+
+.tabelHome tbody tr:nth-child(even) {
+    background: #e3f6f5;
+}
+
+.tabelHome tbody tr:nth-child(odd) {
+    background: #f0f9ff;
+}
+.tabelHome td,
+.tabelHome th {
+    padding: 12px 10px;
+}
+.tabelHome tbody tr:hover {
+    background: #c8e6ff;
+    transform: scale(1.01);
+}

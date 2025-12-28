@@ -1,0 +1,206 @@
+.fatherTableCart {
+    width: 95%;
+    max-width: 1200px;
+    margin:auto;
+    /* padding: 20px; */
+    /* background: #ffffff; */
+    /* border-radius: 14px; */
+    /* box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); */
+    overflow-x: auto;
+
+    /* opacity: 0; */
+    animation: fadeIn 0.6s forwards;
+}
+.headNav {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    background: linear-gradient(to right, #009688, #009966);
+    /* align-items: center; */
+    height: 60px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.nameNav {
+    color: white;
+}
+.headNav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    color: #dff2ed;
+    align-items: center;
+}
+.logoutBtn button {
+    background-color: white;
+    color: #1aa195;
+    height: 40px;
+    width: 80px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 14px;
+}
+.welcomeCart {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 15px;
+    margin-bottom: 40px;
+}
+.welcomeCart > :first-child {
+    font-size: 25px;
+    font-weight: 600;
+}
+.welcomeCart > :last-child {
+    font-size: 14px;
+    color: #4a5565;
+}
+
+.divTableCart{
+    border-radius: 8px;
+    overflow: hidden;
+}
+.tableCart {
+    width: 100%;
+    border-collapse: collapse;
+    /* min-width: 700px; */
+}
+.theadCart{
+        background: linear-gradient(to right, #2f8f9d, #3a7f7b);
+
+}
+.theadCart th {
+    /* border-radius: 8px; */
+    color: #fff;
+    /* padding: 14px 12px; */
+    font-size: 16px;
+    text-align: left;
+}
+
+.tbodyCart th,
+.tbodyCart td {
+    padding: 12px;
+    font-size: 15px;
+    border-bottom: 1px solid #e5e5e5;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+.tbodyCart th {
+    text-align: left;
+}
+.totalPriceTd{
+    color: green;
+}
+.tbodyCart tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.tbodyCart tr:hover {
+    background: #f2f2f2;
+}
+
+.deleteBtn {
+    padding: 6px 12px;
+    background: #e63946;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.deleteBtn:hover {
+    background: #b3202d;
+    transform: scale(1.05) translateY(-2px);
+}
+
+.btnSubmitCart {
+    display: block;
+    margin: auto;
+    /* margin: 30px auto 50px auto; */
+    width: 100%;
+    padding: 12px 28px;
+    background: linear-gradient(to right,#009966, #009688);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.btnSubmitCart:hover {
+    /* background: #333; */
+    filter: brightness(0.8);
+    transform: scale(1.005);
+}
+
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.emptyMessage {
+    font-size: 24px;
+    text-align: center;
+    margin-top: 100px;
+    color: #555;
+}
+.yazan {
+    text-align: center;
+}
+.action{
+    display: flex;
+    justify-content: center;
+}
+
+.footerCart{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    /* margin-top: 10px; */
+    /* background-color: red; */
+}
+.footerCart .footerPartOne{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.footerCart .footerPartTwo{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.footerCart .footerPartTwo p:last-child{
+    color: green;
+    font-size: 30px;
+    font-weight: bold;
+}
+.footerCart .footerPartOne p:last-child{
+    color: black;
+    font-size: 30px;
+}
+.footerCart .footerPartOne p:first-child,
+.footerCart .footerPartTwo p:first-child{
+    color: grey;
+}
+.lastCart{
+    /* background-color: grey; */
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+
+    margin-top: 50px;
+    border-radius: 8px;
+    padding: 20px 30px;
+    overflow: hidden;
+}

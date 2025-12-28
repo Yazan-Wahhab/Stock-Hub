@@ -1,0 +1,184 @@
+.fatherComment {
+    background-color: #f9fafb;
+}
+.headNav {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    background: linear-gradient(to right, #009688, #009966);
+    /* align-items: center; */
+    height: 60px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.nameNav {
+    color: white;
+}
+.headNav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    color: #dff2ed;
+    align-items: center;
+}
+.logoutBtn button {
+    background-color: white;
+    color: #1aa195;
+    height: 40px;
+    width: 80px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 14px;
+}
+.welcomeStocks {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+.welcomeComments > :first-child {
+    font-size: 25px;
+    font-weight: 600;
+}
+.welcomeComments > :last-child {
+    font-size: 14px;
+}
+.bodyComments {
+    width: 80%;
+    background-color: white;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 20px;
+}
+.welcomeComments {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+.welcomeComments p {
+    font-weight: 500;
+}
+.inputsComments {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px 20px;
+    width: 100%;
+    /* height: 400px; */
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.inputsComments button {
+    display: flex;
+    align-items: center;
+    height: 45px;
+    width: 200px;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    background: linear-gradient(to right, #009688, #009966);
+    justify-content: center;
+    gap: 7px;
+    font-size: 17px;
+    color: white;
+}
+.inputsComments p {
+    font-size: 20px;
+    color: #101828;
+}
+.inputsComments div {
+    display: flex;
+    flex-direction: column;
+    /* gap: 100px; */
+}
+.inputsCommentsSubmit input:focus,
+.inputsCommentsSubmit textarea:focus {
+    border: 2px solid #009688;
+    outline: none;
+    transition: border 0.2s ease;
+}
+
+.firstInputDiv input {
+    height: 30px;
+    border: 2px solid #00968753;
+    border-radius: 8px;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+}
+.secondInputDiv input {
+    height: 50px;
+    border: 2px solid #00968753;
+    border-radius: 8px;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+}
+.inputsComments div label {
+    color: grey;
+    margin-bottom: 12px;
+}
+.inputsCommentsSubmit {
+    display: flex;
+    /* background-color: red; */
+    flex-direction: column;
+    gap: 50px;
+}
+.thirdInputDiv textarea {
+    height: 110px;
+    border: 2px solid #00968753;
+    padding: 10px 15px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    font-size: 15px;
+}
+.commentsDivs{
+    display: flex;
+    gap: 20px;
+}
+.allCaption{
+    margin-bottom: 25px;
+    font-size: 22px;
+}
+.leftSideComments p{
+    background-color: #009689;
+    width: 40px;
+    font-weight: bold;
+    height: 40px;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.dateComment{
+    margin-bottom: 10px;
+    color: #99a1af;
+    font-size: 13.5px;
+}
+.contentComment{
+    color: #3c4153;
+    font-size: 16px;
+    font-weight: 500;
+}
+.userComments{
+    padding: 20px;
+    background-color: sandybrown;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+background-color: white;
+border-radius: 8px;
+width: 100%;
+}
+.mainComment hr{
+    margin-bottom: 30px;
+    margin-top: 15px;
+}
+.nameComment{
+    font-weight: bold;
+}

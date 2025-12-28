@@ -1,0 +1,221 @@
+.headNav {
+    display: flex;
+    justify-content: space-around;
+    background: linear-gradient(to right, #009688, #009966);
+    /* align-items: center; */
+    height: 60px;
+    position: sticky;
+    top: 0;
+    width: 100%;
+}
+.nameNav {
+    color: white;
+}
+.headNav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    color: #dff2ed;
+    align-items: center;
+}
+.logoutBtn button {
+    background-color: white;
+    color: #1aa195;
+    height: 40px;
+    width: 80px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 14px;
+}
+.fatherViewPage {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.sonViewPage {
+    position: relative;
+    box-sizing: border-box;
+    padding: 40px;
+    height: 470px;
+    width: 100%;
+    display: flex;
+    gap: 30px;
+    background-color: yellow;
+    overflow: hidden;
+    margin-bottom: 40px;
+}
+.sonViewPage::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: brightness(0.2);
+    z-index: 1;
+}
+.sonViewPage > * {
+    position: relative;
+    z-index: 2;
+}
+.sonViewPage img {
+    width: 140px;
+    border: 4px solid white;
+    height: 140px;
+    /* object-fit: contain; */
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column-reverse;
+    margin-left: 160px;
+}
+.dataViewPage {
+    box-sizing: border-box;
+    padding: 20px;
+    width: 85%;
+    /* margin: auto; */
+    display: flex;
+    /* gap: 10px; */
+    justify-content: space-between;
+    background-color: transparent;
+    margin-bottom: 40px;
+}
+.dataViewPage h1 {
+    /* text-align: center; */
+}
+.dataViewPage .containerView {
+    background-color: red;
+    width: 23%;
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.dataViewTop {
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 10px;
+}
+.dataViewTop p > :first-child {
+    background-color: #33c1b3;
+    padding: 5px;
+    border-radius: 8px;
+    /* height: 30px; */
+    /* width: 30px; */
+}
+.dataViewTopValue {
+    color: white;
+    font-size: 17px;
+}
+.containerView > :last-child {
+    color: white;
+    font-size: 25px;
+    font-weight: 500;
+}
+/* .portfolioData div {
+    display: flex;
+    flex-direction: column;
+    background-color: red;
+    gap: 15px;
+    border-radius: 9px;
+    height: auto;
+    width: 27%;
+    padding: 20px 30px;
+    box-sizing: border-box;
+}
+.portfolioData div > :first-child {
+    background-color: aqua;
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.portfolioData div p {
+    color: white;
+}
+.portfolioData div h1 {
+    color: white;
+    font-weight: bold;
+} */
+
+.divImg {
+    background-color: transparent;
+    display: flex;
+    flex-direction: column-reverse;
+}
+.rightSideView {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 15px;
+    background-color: transparent;
+    /* flex-direction: column; */
+    /* padding-top: 15px; */
+}
+.nameView {
+    font-size: 35px;
+    font-weight: bold;
+    color: white;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.nameView span {
+    background: linear-gradient(to right, #009688, #009966);
+    padding: 5px 15px;
+    border-radius: 18px;
+    font-size: 20px;
+}
+.indestryView {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+.cup {
+    font-size: 25px;
+}
+.cup span {
+    font-weight: bold;
+}
+.PurchasePrice {
+    /* font-weight: bold; */
+    font-size: 18px;
+}
+.PurchasePrice span {
+    font-weight: bold;
+}
+.totalStocks,
+.availableStocks {
+    font-size: 18px;
+}
+.totalStocks span,
+.availableStocks span {
+    font-weight: bold;
+}
+.commentView {
+    word-break: break-all;
+    max-width: 250px;
+    /* background-color: aqua; */
+}
+.aboutView {
+    background-color: white;
+    width: 85%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    border-radius: 8px;
+    padding: 30px 20px;
+    box-sizing: border-box;
+}
+.topAboutView {
+    font-size: 25px;
+    font-weight: 500;
+}

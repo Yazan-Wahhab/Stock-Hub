@@ -1,0 +1,66 @@
+.fatherOfTable {
+    width: calc(100% - 40px);
+    padding: 20px;
+    background-color: white;
+    height: 300px;
+}
+.tableHistory {
+    width: 100%;
+    border-collapse: collapse;
+    height: 100%;
+}
+.theadHistory {
+    text-align: center;
+    color: grey;
+    font-size: large;
+    font-weight: bold;
+}
+.tbodyHistory tr,
+.theadHistory tr {
+    border-bottom: 1px solid #ccc;
+}
+.theadHistory:first-child {
+    text-align: left;
+}
+.tbodyHistory tr th {
+    font-weight: bold;
+    color: black;
+    text-align: left;
+}
+.priceHistoryTable {
+    color: #009689;
+}
+.volumeHistoryTable .sourceHistoryTable {
+    color: grey;
+}
+/* .priceHistoryDelete{
+    background-color: red;
+}
+.priceHistoryDelete button{
+    background-color: green;
+
+} */
+ .priceHistoryDelete button {
+    width: 70px;
+    height: 30px;
+
+    border-radius: 10px;
+    border: 1px solid #FCA5A5;
+
+    background-color: #FEE2E2;
+    color: #991B1B;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.priceHistoryDelete button:hover {
+    background-color: #FCA5A5;
+    color: #7F1D1D;
+}
+    .priceHistoryDelete button:active {
+    background-color: #F87171;
+    color: white;
+}

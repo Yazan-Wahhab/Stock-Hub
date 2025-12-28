@@ -1,0 +1,268 @@
+.mainHistory {
+    background-color: #f8fafc;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.headNav {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    background: linear-gradient(to right, #009688, #009966);
+    /* align-items: center; */
+    height: 60px;
+    position: sticky;
+    top: 0;
+}
+.nameNav {
+    color: white;
+}
+.headNav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    color: #dff2ed;
+    align-items: center;
+}
+.logoutBtn button {
+    background-color: white;
+    color: #1aa195;
+    height: 40px;
+    width: 80px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 14px;
+}
+.bodyPrice {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+.headNav {
+    display: flex;
+    justify-content: space-around;
+    background-color: red;
+    /* align-items: center; */
+    height: 60px;
+    position: sticky;
+    top: 0;
+}
+.headNav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+.logoutBtn button {
+    height: 40px;
+    width: 70px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+}
+.historyWelcome {
+    /* background-color: white; */
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 15px;
+    width: 80%;
+}
+.historyWelcome > :first-child {
+    font-size: 25px;
+    font-weight: 600;
+}
+.historyWelcome > :last-child {
+    font-size: 14px;
+}
+.fatherInputsHistory {
+    display: flex;
+    align-items: flex-end;
+    gap: 25px;
+    /* justify-content: space-between; */
+    padding: 20px;
+    background-color: white;
+    border-radius: 12px;
+    border: 1px solid #e0e4ea;
+    width: 80%;
+    box-sizing: border-box;
+}
+.submitHistory {
+    padding: 12px 28px;
+    background: #4a6cf7;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+    box-shadow: 0 4px 10px rgba(74, 108, 247, 0.25);
+}
+
+.submitHistory:hover {
+    background: #3554d7;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(74, 108, 247, 0.35);
+}
+
+.submitHistory:active {
+    transform: translateY(0px);
+    box-shadow: 0 3px 8px rgba(74, 108, 247, 0.25);
+}
+
+.selectHistory {
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+}
+
+.selectHistory p {
+    margin-bottom: 15px;
+    font-weight: bold;
+    font-size: 17px;
+    color: #0f1746;
+}
+
+.selectHistory select {
+    padding: 10px 12px;
+    font-size: 15px;
+    border: 2px solid #c7cdd8;
+    border-radius: 8px;
+    color: #0f1746;
+    background-color: white;
+    transition: 0.2s;
+}
+
+.selectHistory select:focus {
+    border-color: #4a6cf7;
+    outline: none;
+}
+
+.inputsHistory {
+    display: flex;
+    gap: 15px;
+}
+
+.inputsHistory input {
+    padding: 10px 12px;
+    width: 160px;
+    height: 18px;
+    border: 2px solid #c7cdd8;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.inputsHistory input:focus {
+    border-color: #4a6cf7;
+    outline: none;
+}
+
+.typeHistory {
+    /* width: 200px; */
+    width: 80%;
+    box-sizing: border-box;
+    /* background-color: salmon; */
+    /* height: 25px; */
+    padding: 7px 15px 7px 10px;
+    /* display: flex; */
+    /* gap: 10px; */
+    /* justify-content: space-around; */
+}
+.typeHistor{
+    display: flex;
+    border-radius: 8px;
+    background-color: white;
+    width: 18%;
+    padding: 7px 15px 7px 10px;
+    gap: 10px;
+}
+.typeHistory span {
+    border-radius: 8px;
+    width: 100px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition-duration: 0.1s;
+}
+
+.clicked {
+    background-color: #009689;
+    color: white;
+}
+.unclicked {
+    background-color: #f1f5f9;
+    color: #31415d;
+}
+.unclicked:hover {
+    background-color: #e2e8f0;
+}
+.dataHistory {
+    width: 80%;
+    box-sizing: border-box;
+    /* background-color: red; */
+    display: flex;
+    justify-content: space-around;
+    /* background-color: white; */
+    align-items: center;
+    min-height: 100px;
+    /* padding: 200px; */
+}
+.dataHistory .dataHistoryDiv {
+    background-color: #31415d;
+    width: 350px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 20px;
+    gap: 20px;
+    border-radius: 12px;
+}
+.dataHistory .dataHistoryDiv p:first-child {
+    /* margin-bottom: 15px; */
+    color: grey;
+    font-size: large;
+    font-weight: bold;
+}
+.dataHistoryDiv{
+    padding: 15px;
+}
+.dataHistory .dataHistoryDiv div{
+    display: flex;
+    /* padding: 20px;background-color: #0f1746; */
+    gap: 15px;
+    /* justify-content: center; */
+    align-items: center;
+    /* background-color: green; */
+}
+.dataHistory .dataHistoryDiv div span{
+    /* background-color: red; */
+    height: 40px;
+    width: 40px;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.lastPData{
+    font-weight: bold;
+    font-size:   35px;
+    color: white;
+}
+.dataHistory .dataHistoryDiv div p{
+    color: #d0f5d6;
+    font-size: 17px;
+}
+.tableChartHistory {
+    background-color: white;
+    width: 80%;
+    padding-top: 20px;
+    box-sizing: border-box;
+    border-radius: 12px;
+}

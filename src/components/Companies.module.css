@@ -1,0 +1,524 @@
+.headNav {
+    display: flex;
+    justify-content: space-around;
+    background: linear-gradient(to right, #009688, #009966);
+    /* align-items: center; */
+    height: 60px;
+    position: sticky;
+    top: 0;
+    z-index: 11;
+}
+.nameNav {
+    color: white;
+}
+.headNav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    color: #dff2ed;
+    align-items: center;
+}
+.logoutBtn button {
+    background-color: white;
+    color: #1aa195;
+    height: 40px;
+    width: 80px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 14px;
+}
+.welcomeCompanies {
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 15px;
+    margin-left: 23px;
+}
+.welcomeCompanies > :first-child {
+    font-size: 25px;
+    font-weight: 600;
+}
+.welcomeCompanies > :last-child {
+    font-size: 14px;
+}
+.bodyCompanies {
+    width: 85%;
+    background-color:#F1F8FB;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.leftNavCompanies {
+    margin-bottom: 4px;
+}
+.leftNavCompanies div {
+    color: grey;
+}
+.addCompaniesBtn button {
+    height: 40px;
+    width: 141px;
+    border-radius: 12px;
+    background-color: #009689;
+    border: 2px solid transparent;
+    /* font-weight: bold; */
+    font-size: 16px;
+    color: white;
+    padding: 5px;
+    transition-duration: 0.2s;
+}
+.addCompaniesBtn button:hover {
+    background-color: white;
+}
+.searchCompanies {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    width: calc(100% - 40px);
+    background-color: transparent;
+    /* background-color: red; */
+}
+/* .addCompaniesBtn{
+    height:50px;
+    font-size: 18px;
+    width: 140px;
+    border-radius: 8px;
+    border: 2px solid transparent;
+    background-color: red;
+
+} */
+ .addCompaniesBtn {
+    width: 140px;
+    height: 50px;
+
+    border-radius: 14px;
+    border: none;
+
+   background: linear-gradient(
+    to right,
+    #9EC9E5,
+    #A8DFC8
+);
+
+
+    color: #0f172a;
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+.addCompaniesBtn:hover {
+    background: linear-gradient(
+        to right,
+        #8FBFE0,
+        #9FD8C2
+    );
+filter: brightness(0.9);
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(15, 23, 42, 0.15);
+}
+.addCompaniesBtn:active {
+    transform: translateY(0);
+    box-shadow: 0 6px 14px rgba(15, 23, 42, 0.12);
+}
+
+.searchCompanies input {
+    width: calc(100% - 900px);
+    height: 35px;
+    padding-left: 20px;
+    border-radius: 8px;
+    border: 3px solid #e2e8f0;
+    /* margin-left: -20px; */
+    transition-duration: 0.1s;
+    transition-timing-function: linear;
+}
+.searchCompanies input:focus {
+    border: 3px solid #066d85dd;
+    outline: transparent;
+}
+.companiesName {
+    display: grid;
+    background-color: transparent;
+    justify-content: center;
+    grid-template-columns: 400px 400px 400px;
+    grid-template-rows: 470px 470px 470px;
+    gap: 20px;
+    border-radius: 12px;
+    /* max-height: 372px; */
+    /* overflow-y: scroll; */
+    /* padding: 20px; */
+    /* transform: tr; */
+}
+.imgWrapper {
+    width: 100%;
+    height: 192px;
+    overflow: hidden;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+.imgWrapper img {
+    width: 100%;
+    height: 100%;
+    /* overflow: hidden; */
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.imgWrapper:hover img {
+    transform: scale(1.1);
+    /* overflow: hidden; */
+}
+
+.divCompanies {
+    border-radius: 10px;
+    /* border: 2px solid #eee; */
+    background-color: white;
+    /* padding: 20px; */
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    /* border: 2px solid grey; */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.companyOne {
+}
+.companyTwo {
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px;
+    gap: 15px;
+    background-color: white;
+}
+.nameInsideCompany {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.companyIcon {
+    margin-bottom: -5px;
+    display: flex;
+    gap: 63%;
+}
+.companyIcon h3 {
+    width: 100px;
+}
+.companiesName::-webkit-scrollbar {
+    display: none;
+}
+.industryCompany {
+    color: rgba(128, 128, 128, 0.825);
+}
+.captionCompany {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.captionCompany hr {
+    width: 93%;
+}
+.footerCompany {
+    display: flex;
+    gap: 180px;
+}
+.firstFooterCompany {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.secondFooterCompany {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.fatherViewEdit {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 25px;
+    padding: 10px;
+    width: calc(100% - 20px);
+    gap: 30px;
+}
+.fatherViewEdit button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.viewEdit{
+    background:linear-gradient(to right, #BFE0F3    , #C6ECDD); border-radius:8px;
+}
+.viewEdit:hover{
+    background:linear-gradient(to right, #BAE6FD, #A7F3D0);
+    
+
+}
+.editCompanies {
+    border: 2px solid transparent;
+    border-radius: 6px;
+    color: black;
+    /* background-color: #f0fdfa; */
+    background:linear-gradient(to right, #CFE9FA, #D9F5EB);
+    transition-duration: 0.2s;
+}
+.editCompanies:hover {
+background:linear-gradient(to right, #C3E4F6, #CFF1E2);
+}
+.deletecompanis {
+    border: 2px solid transparent;
+    border-radius: 6px;
+    color: black;
+    background-color: rgba(231, 147, 147, 0.344);
+    transition-duration: 0.2s;
+}
+.deletecompanis:hover {
+    background-color: red;
+}
+.fatherViewEdit button:first-child {
+    border: 1px solid transparent;
+    background-color: transparent;
+}
+
+.mainEdit {
+    position: fixed;
+    inset: 0;
+    background: rgba(18, 20, 25, 0.82); /* أغمق شوي */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+/* Modal */
+.sonEdit {
+    width: 92%;
+    max-width: 520px;   /* كان 760 */
+    padding: 32px 28px; /* كان 46 / 44 */
+    border-radius: 12px;
+    position: relative;
+
+    background: #f4f5f7;
+    border: 1px solid #d6d9de;
+
+    box-shadow: 0 35px 90px rgba(0, 0, 0, 0.45);
+    animation: modalIn 0.3s ease-out;
+}
+
+
+@keyframes modalIn {
+    from {
+        opacity: 0;
+        transform: translateY(22px) scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Close Button */
+.cancelEdit {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    border: none;
+
+    background: #e2e5ea;
+    color: #2f3440;
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cancelEdit:hover {
+    background: #e5533d;
+    color: #ffffff;
+}
+
+/* Inputs Wrapper */
+.fatherInputsEdit {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 20px;
+}
+
+/* Labels */
+.fatherInputsEdit label {
+    grid-column: span 2;
+    font-size: 12px;
+    font-weight: 700;
+    color: #5b6472;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+/* Inputs */
+.inputsEdit {
+    grid-column: span 2;
+    padding: 13px 15px;
+    border-radius: 12px;
+    border: 1px solid #c7ccd4;
+    outline: none;
+
+    background: #ffffff;
+    color: #1e2430;
+    font-size: 14px;
+
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+.inputsEdit::placeholder {
+    color: #8c95a3;
+}
+
+.inputsEdit:focus {
+    border-color: #6366f1; /* بنفسجي حديث */
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+}
+
+/* File Inputs */
+.inputsEdit[type="file"] {
+    padding: 12px;
+    cursor: pointer;
+}
+
+/* Submit Button */
+.btnSubmitEdit {
+    grid-column: span 2;
+    margin-top: 22px;
+    padding: 13px;
+
+    border-radius: 999px;
+    border: none;
+
+    background: linear-gradient(135deg, #6366f1, #4f46e5);
+    color: #ffffff;
+
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btnSubmitEdit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 40px rgba(79, 70, 229, 0.45);
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+    .fatherInputsEdit {
+        grid-template-columns: 1fr;
+    }
+
+    .inputsEdit,
+    .btnSubmitEdit,
+    .fatherInputsEdit label {
+        grid-column: span 1;
+    }
+}
+.divCompaniesBtns{
+    margin-top: 10px;
+}
+/* الخلفية المعتمة */
+.fatherSure {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+/* صندوق البوب اب */
+.fatherSure > p,
+.fatherSure > div {
+    background: white;
+}
+
+.fatherSure {
+    flex-direction: column;
+}
+
+/* الكارد */
+.fatherSure > p {
+    display: none;
+}
+
+.fatherSure::before {
+    content: "";
+}
+
+/* المحتوى */
+.fatherSure {
+    gap: 20px;
+}
+
+.fatherSure > p {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.fatherSure > div {
+    padding: 25px 30px;
+    border-radius: 14px;
+    min-width: 320px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+/* النص */
+.fatherSure div p:first-child {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* أزرار */
+.fatherBtnSure {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* زر Delete */
+.fatherBtnSure p:first-child {
+    background: #e53935;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.fatherBtnSure p:first-child:hover {
+    background: #c62828;
+}
+
+/* زر Cancel */
+.fatherBtnSure p:last-child {
+    background: #e0e0e0;
+    color: #333;
+    padding: 10px 25px;
+    height: 26px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.fatherBtnSure p:last-child:hover {
+    background: #bdbdbd;
+}
